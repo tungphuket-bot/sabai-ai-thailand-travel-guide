@@ -1,6 +1,6 @@
 # 🇹🇭 SabaiAI — 100% Free All-Thailand Fair-Price, 5km Map & Live Voice AI Travel Guide
 
-> **Open Free in 1 Second (No Login · No Ads · 12 Languages):** 👉 **[https://sabai-ai.phuket-dmc-os.workers.dev/?src=github](https://sabai-ai.phuket-dmc-os.workers.dev/?src=github)**
+> **Open Free in 1 Second (No Login · No Ads · 12 Languages):** 👉 **[https://sabai-ai.com/?src=github](https://sabai-ai.com/?src=github)**
 
 **SabaiAI (สบาย AI)** is a 100% free, zero-ad, mobile-first AI travel & expat companion covering all **77 provinces of Thailand** — Bangkok, Phuket, Chiang Mai, Pattaya, Koh Samui, Krabi & Hua Hin — in **12 languages** (English, Chinese, Russian, Korean, Japanese, Thai, Hindi, Malay, French, German, Arabic RTL).
 
@@ -24,4 +24,4 @@
 | Condo Electricity (MEA/PEA Official) | 4.2–5.0 THB / unit | 7–10 THB / unit |
 | Phuket Fresh Lobster | 2,200–3,200 THB / kg | > 4,000 THB / kg |
 
-👉 **Try SabaiAI Free Now:** https://sabai-ai.phuket-dmc-os.workers.dev/?src=github
+👉 **Try SabaiAI Free Now:** https://sabai-ai.com/?src=github
